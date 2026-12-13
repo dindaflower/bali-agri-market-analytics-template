@@ -1,0 +1,2 @@
+date,region_name,market_level,commodity,quality_grade,price_idr_per_kg,source_reference
+YYYY-MM-DD,REGION_NAME,MILL_WHOLESALE_OR_RETAIL,COMMODITY_NAME,GRADE_NAME,,BPS_OR_REGIONAL_SOURCE
